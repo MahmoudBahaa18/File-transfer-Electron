@@ -1,0 +1,28 @@
+{
+  "name": "p2p-file-transfer",
+  "version": "1.0.0",
+  "description": "A beautiful P2P file transfer desktop application",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "server": "node server/signaling-server.js",
+    "dev": "concurrently \"npm run server\" \"npm start\""
+  },
+  "keywords": [
+    "p2p",
+    "file transfer",
+    "webrtc",
+    "electron"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "electron": "^28.0.0",
+    "simple-peer": "^9.11.1",
+    "socket.io": "^4.6.0",
+    "socket.io-client": "^4.6.0"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
